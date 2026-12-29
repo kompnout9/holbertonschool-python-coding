@@ -4,9 +4,9 @@ number = random.randint(-10000, 10000)
 lstdig = number % 10
 if number < 0:
     print("Last digit of", number, "is", lstdig, end="")
-if number > 5:
+if lstdig > 5:
     print("and is greater than 5")
-if number < 6 and number != 0:
+if lstdig < 6 and number != 0:
     print("and is less than 6 and not 0")
-if number == 0:
+if lstdig == 0:
     print("and is 0")
