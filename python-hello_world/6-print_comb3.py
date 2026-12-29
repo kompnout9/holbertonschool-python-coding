@@ -5,4 +5,4 @@ for i in range(10):
             if i < f:
                 print(f"{i*10+f:02d}", end=", ")
         else:
-            print(f"{i*10+f:02d}")
+            print(f"{i*10+f:02d}".format())
