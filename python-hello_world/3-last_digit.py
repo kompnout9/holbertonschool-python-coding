@@ -2,8 +2,7 @@
 import random
 number = random.randint(-10000, 10000)
 lstdig = number % 10
-if number < 0:
-    print("Last digit of", number, "is", lstdig, end="")
+print("Last digit of", number, "is", lstdig, end="")
 if lstdig > 5:
     print("and is greater than 5")
 if lstdig < 6 and number != 0:
